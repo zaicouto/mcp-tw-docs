@@ -1,0 +1,8 @@
+{
+  "Tailwind Docs": {
+    "command": "node",
+    "args": [
+      "path/to/mcp-tw-docs/server.js"
+    ]
+  }
+}
